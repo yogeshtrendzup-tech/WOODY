@@ -1,0 +1,169 @@
+
+.admin-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 260px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 18px;
+  color: #fff;
+  background: #17645F;
+  transition: transform 0.3s ease;
+}
+
+/* Logo */
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px 35px;
+  border-bottom: 1px solid rgba(255,255,255,0.13);
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.sidebar-brand span {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.sidebar-close-btn {
+  display: none;
+  color: #fff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* Menu */
+
+.sidebar-menu-heading {
+  margin: 32px 12px 15px;
+  color: rgba(255,255,255,0.55);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 13px;
+  border-radius: 8px;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.10);
+}
+
+.sidebar-link.active {
+  color: #17645F;
+  background: #fff;
+  font-weight: 700;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Bottom */
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.13);
+}
+
+.sidebar-bottom-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px 20px;
+}
+
+.sidebar-bottom-brand h4 {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.sidebar-bottom-brand p {
+  color: rgba(255,255,255,0.6);
+  font-size: 10px;
+}
+
+.sidebar-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  background: rgba(255,255,255,0.10);
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sidebar-logout:hover {
+  color: #fff;
+  background: #FF6845;
+}
+
+.sidebar-copyright {
+  margin-top: 20px;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  font-size: 10px;
+}
+
+/* Overlay */
+
+.sidebar-overlay {
+  display: none;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .admin-sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn {
+    display: flex;
+  }
+
+  .sidebar-overlay.show {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: block;
+    background: rgba(0,0,0,0.45);
+  }
+}

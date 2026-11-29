@@ -1,0 +1,22 @@
+.admin-layout {
+  min-height: 100vh;
+  background: #F3EEE8;
+}
+
+.admin-main {
+  min-height: 100vh;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .admin-main {
+    margin-left: 0;
+  }
+}

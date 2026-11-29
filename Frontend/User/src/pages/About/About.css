@@ -1,0 +1,802 @@
+/* =====================================
+   ABOUT PAGE GLOBAL
+===================================== */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f3eee8;
+  color: #333;
+}
+
+.about-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-page a {
+  text-decoration: none;
+}
+
+.about-section-label {
+  display: inline-block;
+  color: #ff6845;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+
+/* =====================================
+   SCROLL REVEAL ANIMATION
+===================================== */
+
+.about-reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.about-reveal.about-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.about-hero {
+  min-height: 620px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  padding: 80px 9%;
+
+  background-image:
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800");
+
+  background-position: center;
+  background-size: cover;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 48, 45, 0.88) 0%,
+      rgba(18, 48, 45, 0.65) 45%,
+      rgba(18, 48, 45, 0.08) 100%
+    );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.about-eyebrow {
+  color: #ff9a7f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.about-hero h1 {
+  margin: 25px 0;
+
+  color: #fff;
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.13;
+}
+
+.about-hero h1 span {
+  color: #ff947b;
+}
+
+.about-hero-content > p {
+  max-width: 480px;
+  margin-bottom: 32px;
+
+  color: #eee9e3;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.about-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 25px;
+
+  background: #ff6845;
+  color: #fff;
+
+  border-radius: 5px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: 0.3s ease;
+}
+
+.about-primary-btn:hover {
+  background: #fff;
+  color: #17645f;
+  transform: translateY(-4px);
+}
+
+.about-hero-bottom {
+  position: absolute;
+  right: 8%;
+  bottom: 35px;
+
+  display: flex;
+  gap: 30px;
+
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+/* =====================================
+   OUR STORY
+===================================== */
+
+.about-story-section {
+  max-width: 1400px;
+  margin: auto;
+
+  padding: 110px 7%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+
+  align-items: center;
+}
+
+.about-story-image {
+  position: relative;
+  height: 550px;
+}
+
+.about-story-image > img {
+  border-radius: 4px;
+  transition: transform 0.7s ease;
+}
+
+.about-story-image:hover > img {
+  transform: scale(1.025);
+}
+
+.story-image-badge {
+  position: absolute;
+  right: -25px;
+  bottom: 30px;
+
+  padding: 24px 30px;
+
+  background: #17645f;
+  color: #fff;
+
+  min-width: 210px;
+}
+
+.story-image-badge span {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+.story-image-badge p {
+  margin-top: 7px;
+  font-size: 11px;
+  color: #e2e9e5;
+}
+
+.about-story-content h2,
+.craft-content h2 {
+  margin: 18px 0 25px;
+
+  color: #17645f;
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.25;
+}
+
+.about-story-content h2 span,
+.craft-content h2 span {
+  color: #ff6845;
+}
+
+.about-story-content > p,
+.craft-content > p {
+  margin-bottom: 17px;
+
+  color: #777;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 15px;
+
+  color: #17645f;
+  font-size: 13px;
+  font-weight: 800;
+
+  transition: 0.3s ease;
+}
+
+.about-text-link:hover {
+  color: #ff6845;
+  gap: 18px;
+}
+
+
+/* =====================================
+   MISSION & VISION
+===================================== */
+
+.about-mission-section {
+  padding: 100px 7%;
+  background: #fffdfb;
+}
+
+.about-section-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-section-heading h2,
+.about-values-heading h2 {
+  margin: 15px 0;
+
+  color: #17645f;
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(35px, 4vw, 46px);
+}
+
+.about-section-heading h2 span,
+.about-values-heading h2 span {
+  color: #ff6845;
+}
+
+.about-section-heading > p,
+.about-values-heading > p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.mission-vision-grid {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.mission-card,
+.vision-card {
+  padding: 45px;
+
+  min-height: 320px;
+
+  border-radius: 8px;
+
+  transition: 0.4s ease;
+}
+
+.mission-card {
+  background: #f3eee8;
+  color: #17645f;
+}
+
+.vision-card {
+  background: #17645f;
+  color: #fff;
+}
+
+.mission-card:hover,
+.vision-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.08);
+}
+
+.mission-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  border-radius: 50%;
+
+  background: #ff6845;
+  color: #fff;
+}
+
+.mission-card > span,
+.vision-card > span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.mission-card h3,
+.vision-card h3 {
+  margin: 17px 0;
+
+  font-family: "Playfair Display", serif;
+  font-size: 29px;
+}
+
+.mission-card p,
+.vision-card p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.mission-card p {
+  color: #777;
+}
+
+.vision-card p {
+  color: #e0e9e7;
+}
+
+
+/* =====================================
+   CRAFTSMANSHIP
+===================================== */
+
+.about-craft-section {
+  max-width: 1400px;
+  margin: auto;
+
+  padding: 110px 7%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+
+  align-items: center;
+}
+
+.craft-image {
+  height: 550px;
+  overflow: hidden;
+}
+
+.craft-image img {
+  transition: transform 0.8s ease;
+}
+
+.craft-image:hover img {
+  transform: scale(1.06);
+}
+
+.craft-features {
+  display: grid;
+  gap: 17px;
+  margin-top: 30px;
+}
+
+.craft-features div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #17645f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.craft-features svg {
+  flex-shrink: 0;
+  color: #ff6845;
+}
+
+
+/* =====================================
+   WHY CHOOSE WOODY
+===================================== */
+
+.why-woody-section {
+  padding: 100px 7%;
+  background: #fffdfb;
+}
+
+.why-woody-grid {
+  max-width: 1250px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.why-woody-card {
+  position: relative;
+
+  padding: 35px 25px;
+  min-height: 280px;
+
+  background: #f3eee8;
+  border-radius: 7px;
+
+  transition: 0.4s ease;
+}
+
+.why-woody-card:hover {
+  background: #17645f;
+  transform: translateY(-9px);
+  box-shadow: 0 15px 30px rgba(23, 100, 95, 0.15);
+}
+
+.why-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #17645f;
+  color: white;
+
+  border-radius: 50%;
+
+  transition: 0.3s ease;
+}
+
+.why-woody-card:hover .why-icon {
+  background: #ff6845;
+}
+
+.why-number {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+
+  color: #d4c9bd;
+  font-size: 25px;
+  font-family: "Playfair Display", serif;
+}
+
+.why-woody-card h3 {
+  margin: 25px 0 13px;
+
+  color: #17645f;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+
+  transition: 0.3s ease;
+}
+
+.why-woody-card p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+
+  transition: 0.3s ease;
+}
+
+.why-woody-card:hover h3,
+.why-woody-card:hover p {
+  color: #fff;
+}
+
+.why-woody-card:hover .why-number {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+
+/* =====================================
+   CORE VALUES
+===================================== */
+
+.about-values-section {
+  padding: 100px 7%;
+}
+
+.about-values-heading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-values-grid {
+  max-width: 1250px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.about-value-item {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.value-icon {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 22px;
+
+  border-radius: 50%;
+
+  background: #17645f;
+  color: #fff;
+
+  transition: 0.4s ease;
+}
+
+.about-value-item:hover .value-icon {
+  background: #ff6845;
+  transform: rotateY(180deg);
+}
+
+.about-value-item h3 {
+  margin-bottom: 13px;
+
+  color: #17645f;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+}
+
+.about-value-item p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+/* =====================================
+   FINAL CTA
+===================================== */
+
+.about-cta-section {
+  position: relative;
+
+  min-height: 440px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 70px 20px;
+
+  text-align: center;
+
+  background-image:
+    linear-gradient(
+      rgba(15, 57, 53, 0.82),
+      rgba(15, 57, 53, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800");
+
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.about-cta-content {
+  max-width: 650px;
+}
+
+.about-cta-content > span {
+  color: #ff9a7f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.about-cta-content h2 {
+  margin: 20px 0;
+
+  color: #fff;
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(38px, 5vw, 55px);
+  line-height: 1.2;
+}
+
+.about-cta-content h2 span {
+  color: #ff947b;
+}
+
+.about-cta-content > p {
+  margin-bottom: 30px;
+
+  color: #e2e9e7;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 15px 25px;
+
+  background: #ff6845;
+  color: #fff;
+
+  border-radius: 5px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: 0.3s ease;
+}
+
+.about-cta-btn:hover {
+  background: #fff;
+  color: #17645f;
+  transform: translateY(-4px);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+  .about-story-section,
+  .about-craft-section {
+    gap: 40px;
+  }
+
+  .why-woody-grid,
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-story-image,
+  .craft-image {
+    height: 450px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    min-height: 560px;
+    padding: 60px 7%;
+  }
+
+  .about-hero h1 {
+    font-size: 46px;
+  }
+
+  .about-hero-bottom {
+    left: 7%;
+    right: auto;
+    gap: 15px;
+    font-size: 8px;
+  }
+
+  .about-story-section,
+  .about-craft-section {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    gap: 45px;
+  }
+
+  .about-story-image,
+  .craft-image {
+    height: 430px;
+  }
+
+  .story-image-badge {
+    right: -5px;
+  }
+
+  .about-mission-section,
+  .why-woody-section,
+  .about-values-section {
+    padding: 75px 6%;
+  }
+
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-card,
+  .vision-card {
+    padding: 35px;
+  }
+
+  .about-section-heading h2,
+  .about-values-heading h2 {
+    font-size: 36px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .about-hero {
+    min-height: 510px;
+  }
+
+  .about-hero h1 {
+    font-size: 39px;
+  }
+
+  .about-hero-content > p {
+    font-size: 14px;
+  }
+
+  .about-story-image,
+  .craft-image {
+    height: 330px;
+  }
+
+  .about-story-content h2,
+  .craft-content h2 {
+    font-size: 34px;
+  }
+
+  .why-woody-grid,
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-woody-card {
+    min-height: auto;
+  }
+
+  .about-values-grid {
+    gap: 10px;
+  }
+
+  .about-cta-section {
+    min-height: 400px;
+    background-attachment: scroll;
+  }
+
+  .about-cta-content h2 {
+    font-size: 38px;
+  }
+
+}

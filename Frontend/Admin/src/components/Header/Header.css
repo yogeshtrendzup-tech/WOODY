@@ -1,0 +1,127 @@
+.admin-header {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  background: #fff;
+  border-bottom: 1px solid #eeeae4;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-left {
+  gap: 15px;
+}
+
+.header-title h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  color: #252525;
+}
+
+.header-title p {
+  margin-top: 4px;
+  color: #999;
+  font-size: 11px;
+}
+
+.header-menu-btn {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #17645F;
+  cursor: pointer;
+}
+
+.header-right {
+  gap: 25px;
+}
+
+.header-notification {
+  position: relative;
+  display: flex;
+  padding: 9px;
+  border: none;
+  border-radius: 50%;
+  color: #555;
+  background: #f6f5f2;
+  cursor: pointer;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #ff6845;
+}
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.header-avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #17645F;
+  background: #eaf3f0;
+}
+
+.header-profile-info h4 {
+  color: #333;
+  font-size: 12px;
+}
+
+.header-profile-info span {
+  display: block;
+  margin-top: 4px;
+  color: #999;
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .header-menu-btn {
+    display: flex;
+  }
+
+  .admin-header {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .admin-header {
+    height: 72px;
+    padding: 0 14px;
+  }
+
+  .header-title h2 {
+    font-size: 17px;
+  }
+
+  .header-title p {
+    display: none;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .header-profile-info {
+    display: none;
+  }
+}

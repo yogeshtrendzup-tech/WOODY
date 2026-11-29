@@ -1,0 +1,534 @@
+
+.dashboard-page {
+  width: 100%;
+  padding: 30px;
+  color: #252525;
+  font-family: "Inter", sans-serif;
+}
+
+/* Welcome */
+
+.dashboard-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-subtitle {
+  color: #ff6845;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dashboard-welcome h1 {
+  margin: 9px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.dashboard-welcome p,
+.dashboard-section-heading p {
+  color: #929292;
+  font-size: 13px;
+}
+
+.dashboard-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 16px;
+  border: 1px solid #e9e4dd;
+  border-radius: 8px;
+  background: white;
+  color: #17645f;
+  font-size: 12px;
+}
+
+/* Stats */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.dashboard-stat-card {
+  padding: 22px;
+  border: 1px solid #eeeae4;
+  border-radius: 12px;
+  background: white;
+  transition: 0.3s ease;
+}
+
+.dashboard-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #17645f;
+  background: #eaf3f0;
+}
+
+.dashboard-stat-card:nth-child(2) .stat-icon {
+  color: #ff6845;
+  background: #fff0eb;
+}
+
+.dashboard-stat-card:nth-child(3) .stat-icon {
+  color: #a17b35;
+  background: #f8f1e2;
+}
+
+.dashboard-stat-card:nth-child(4) .stat-icon {
+  color: #6c65a9;
+  background: #f0effa;
+}
+
+.stat-change {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.stat-change.positive {
+  color: #21976a;
+}
+
+.stat-change.negative {
+  color: #df5b51;
+}
+
+.stat-card-info {
+  margin-top: 20px;
+}
+
+.stat-card-info h3 {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.stat-card-info p {
+  margin-top: 5px;
+  color: #777;
+  font-size: 13px;
+}
+
+.stat-comparison {
+  display: block;
+  margin-top: 15px;
+  color: #aaa;
+  font-size: 10px;
+}
+
+/* Common Section Cards */
+
+.dashboard-chart-card,
+.dashboard-table-card,
+.dashboard-enquiry-card {
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #eeeae4;
+  border-radius: 12px;
+  background: white;
+}
+
+.dashboard-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.dashboard-section-heading h2 {
+  margin-bottom: 7px;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.dashboard-section-heading select {
+  padding: 9px 13px;
+  border: 1px solid #e8e5e1;
+  border-radius: 7px;
+  outline: none;
+  color: #444;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Sales Chart */
+
+.sales-chart {
+  height: 260px;
+  display: flex;
+  gap: 15px;
+}
+
+.chart-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  color: #999;
+  font-size: 10px;
+}
+
+.chart-content {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.chart-grid-lines {
+  position: absolute;
+  inset: 0 0 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chart-grid-lines span {
+  width: 100%;
+  border-top: 1px dashed #e9e9e9;
+}
+
+.chart-bars {
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.chart-bar-group {
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  z-index: 1;
+}
+
+.chart-bar {
+  width: min(65%, 35px);
+  min-height: 5px;
+  border-radius: 5px 5px 0 0;
+  background: #17645f;
+  transition: background 0.3s ease;
+}
+
+.chart-bar:hover {
+  background: #ff6845;
+}
+
+.chart-bar-group span {
+  color: #999;
+  font-size: 10px;
+}
+
+/* Recent Orders Table */
+
+.dashboard-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.dashboard-table th {
+  padding: 15px 12px;
+  color: #888;
+  background: #faf9f7;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dashboard-table td {
+  padding: 17px 12px;
+  border-bottom: 1px solid #f0efed;
+  color: #555;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.dashboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.order-id {
+  color: #17645f !important;
+  font-weight: 600;
+}
+
+.order-amount {
+  color: #252525 !important;
+  font-weight: 600;
+}
+
+.order-status,
+.enquiry-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.order-status.delivered {
+  color: #16855d;
+  background: #e9f7f0;
+}
+
+.order-status.processing {
+  color: #b17b20;
+  background: #fff5df;
+}
+
+.order-status.pending {
+  color: #d66b4f;
+  background: #fff0eb;
+}
+
+.dashboard-view-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 7px;
+  color: #17645f;
+  background: #eaf3f0;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dashboard-view-btn:hover {
+  color: white;
+  background: #17645f;
+}
+
+/* Recent Enquiries */
+
+.enquiry-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.enquiry-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0efed;
+}
+
+.enquiry-item:last-child {
+  border-bottom: none;
+}
+
+.enquiry-avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #17645f;
+  background: #eaf3f0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.enquiry-info {
+  flex: 1;
+}
+
+.enquiry-info h4 {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.enquiry-info p {
+  margin-bottom: 5px;
+  color: #666;
+  font-size: 12px;
+}
+
+.enquiry-info span {
+  color: #aaa;
+  font-size: 10px;
+}
+
+.enquiry-status.new {
+  color: #17645f;
+  background: #eaf3f0;
+}
+
+.enquiry-status.pending {
+  color: #b17b20;
+  background: #fff5df;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard-page {
+    padding: 20px 15px;
+  }
+
+  .dashboard-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-chart-card,
+  .dashboard-table-card,
+  .dashboard-enquiry-card {
+    padding: 18px 14px;
+  }
+
+  .dashboard-section-heading h2 {
+    font-size: 18px;
+  }
+
+  .sales-chart {
+    gap: 8px;
+  }
+
+  .chart-bars {
+    gap: 5px;
+  }
+
+  .chart-bar {
+    width: 65%;
+  }
+
+  .chart-bar-group span {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 450px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .dashboard-stat-card {
+    padding: 18px;
+  }
+
+  .dashboard-section-heading {
+    align-items: flex-start;
+  }
+
+  .dashboard-section-heading p {
+    font-size: 11px;
+  }
+
+  .dashboard-view-btn {
+    padding: 8px;
+    white-space: nowrap;
+  }
+
+  .enquiry-item {
+    gap: 9px;
+  }
+}
+
+
+/* ================= SALES CHART FOOTER ================= */
+
+.sales-chart-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee7df;
+}
+
+.sales-chart-footer span {
+  color: #777;
+  font-size: 12px;
+}
+
+.sales-chart-footer h3 {
+  margin-top: 7px;
+  color: #17645f;
+  font-size: 25px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+}
+
+.sales-chart-note {
+  padding: 8px 13px;
+  background: #eaf4f1;
+  color: #17645f !important;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.chart-bar {
+  transition: height 0.5s ease;
+  cursor: pointer;
+}
+
+.chart-bar:hover {
+  filter: brightness(1.15);
+}
+
+@media (max-width: 600px) {
+  .sales-chart-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sales-chart-footer h3 {
+    font-size: 22px;
+  }
+}

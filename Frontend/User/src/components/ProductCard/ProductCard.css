@@ -1,0 +1,270 @@
+/* ================= PRODUCT CARD ================= */
+
+.collection-product-card {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #fffdfb;
+  border: 1px solid #eee5db;
+  border-radius: 17px;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.045);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.collection-product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= PRODUCT LINK ================= */
+
+.product-card-link {
+  display: block;
+  flex: 1;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ================= PRODUCT IMAGE ================= */
+
+.collection-product-image {
+  position: relative;
+  width: 100%;
+  height: 230px;
+
+  overflow: hidden;
+  border-radius: 12px;
+
+  background: #eee5db;
+}
+
+.collection-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.65s ease;
+}
+
+.collection-product-card:hover .collection-product-image img {
+  transform: scale(1.08);
+}
+
+/* ================= DISCOUNT BADGE ================= */
+
+.product-discount {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+
+  padding: 7px 12px;
+
+  border-radius: 7px;
+
+  background: #ff6845;
+  color: #fff;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ================= WISHLIST BUTTON ================= */
+
+.product-wishlist {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 3;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #333;
+
+  cursor: pointer;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.product-wishlist:hover {
+  background: #ff6845;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Active wishlist state */
+
+.product-wishlist.wishlisted {
+  background: #fff0eb;
+  color: #ff6845;
+}
+
+.product-wishlist.wishlisted svg {
+  fill: #ff6845;
+}
+
+.product-wishlist.wishlisted:hover {
+  background: #ff6845;
+  color: #fff;
+}
+
+.product-wishlist.wishlisted:hover svg {
+  fill: #fff;
+}
+
+/* ================= PRODUCT INFORMATION ================= */
+
+.collection-product-info {
+  padding: 13px 3px 5px;
+}
+
+.collection-product-info h3 {
+  margin: 0 0 9px;
+
+  color: #242424;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ================= PRODUCT RATING ================= */
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  margin-bottom: 13px;
+}
+
+.product-rating span {
+  color: #ff6845;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.product-rating small {
+  color: #858585;
+  font-size: 11px;
+}
+
+/* ================= PRODUCT PRICE ================= */
+
+.collection-product-price {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.collection-product-price strong {
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.collection-product-price del {
+  color: #999;
+  font-size: 13px;
+}
+
+/* ================= ADD TO CART BUTTON ================= */
+
+.product-add-cart {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #17645f;
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.product-add-cart:hover {
+  background: #ff6845;
+  transform: translateY(-2px);
+}
+
+.product-add-cart:active {
+  transform: scale(0.98);
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 768px) {
+  .collection-product-image {
+    height: 200px;
+  }
+
+  .collection-product-card {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 550px) {
+  .collection-product-image {
+    height: 170px;
+  }
+
+  .collection-product-info h3 {
+    font-size: 14px;
+  }
+
+  .collection-product-price strong {
+    font-size: 14px;
+  }
+
+  .product-add-cart {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .product-wishlist {
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+  }
+}
