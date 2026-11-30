@@ -17,7 +17,7 @@ import ProductCard from "../../components/ProductCard/ProductCard";
 
 import "./ProductDetails.css";
 
-const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
+const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "").replace(/^\/api$/, "");
 
 const ProductDetails = () => {
     const { id } = useParams();

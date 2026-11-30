@@ -12,7 +12,7 @@ import {
 
 import "./ManageProducts.css";
 
-const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
+const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "").replace(/^\/api$/, "");
 
 const ManageProducts = () => {
   const [products, setProducts] = useState([]);

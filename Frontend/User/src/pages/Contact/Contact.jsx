@@ -17,7 +17,7 @@ import { toast } from "react-toastify";
 import "./Contact.css";
 
 const BACKEND_URL =
-  (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
+  (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "").replace(/^\/api$/, "");
 
 const faqs = [
   {

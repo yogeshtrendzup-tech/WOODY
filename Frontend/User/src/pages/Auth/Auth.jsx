@@ -16,7 +16,7 @@ import { toast } from "react-toastify";
 import "./Auth.css";
 
 const BACKEND_URL =
-  (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
+  (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "").replace(/^\/api$/, "");
 
 // Security questions must match the backend allowlist.
 const SECURITY_QUESTIONS = [
