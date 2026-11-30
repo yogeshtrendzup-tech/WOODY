@@ -6,7 +6,7 @@ import bed1_1 from "./bed_1.1.avif"
 import bed2 from "./bed2.avif"
 import bed2_1 from "./bed_2.1.avif"
 
-import bed3 from "./bed3.avif"
+import bed3 from "./Bed3.avif"
 import bed3_1 from "./bed_3.1.avif"
 
 import bed4 from "./bed4.avif"
