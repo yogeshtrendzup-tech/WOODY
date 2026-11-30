@@ -1,0 +1,9 @@
+{
+  "name": "woody-monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix Backend && npm install --prefix Frontend/User && npm install --prefix Frontend/Admin",
+    "build": "node scripts/build.mjs"
+  }
+}

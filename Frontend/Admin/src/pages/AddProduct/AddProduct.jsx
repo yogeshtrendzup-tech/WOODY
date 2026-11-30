@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Plus, Upload, X } from "lucide-react";
 import "./AddProduct.css";
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL;
+const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
 
 const AddProduct = () => {
     const navigate = useNavigate();

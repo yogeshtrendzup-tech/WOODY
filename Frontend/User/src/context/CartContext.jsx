@@ -8,7 +8,7 @@ import React, {
 export const CartContext = createContext();
 
 const BACKEND_URL =
-    import.meta.env.VITE_BACKEND_URL || "http://localhost:8000";
+    (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
 
 export const CartProvider = ({ children }) => {
 

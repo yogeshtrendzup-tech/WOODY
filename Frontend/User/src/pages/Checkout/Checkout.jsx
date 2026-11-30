@@ -5,7 +5,7 @@ import { MapPin, CreditCard, Truck, ShieldCheck } from "lucide-react";
 import { toast } from "react-toastify";
 import "./Checkout.css";
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:8000";
+const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
 
 const Checkout = () => {
     const navigate = useNavigate();

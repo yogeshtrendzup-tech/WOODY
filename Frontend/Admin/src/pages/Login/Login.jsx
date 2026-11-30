@@ -3,7 +3,7 @@ import { Eye, EyeOff, LockKeyhole, Mail, Sofa } from "lucide-react";
 import "./Login.css";
 import { useNavigate } from "react-router-dom"
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:8000";
+const BACKEND_URL = (import.meta.env.VITE_BACKEND_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000")).replace(/\/+$/, "");
 
 const Login = () => {
   const navigate = useNavigate();
