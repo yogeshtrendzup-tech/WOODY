@@ -42,7 +42,7 @@ const HeroSection = () => {
           </p>
 
           <div className="hero-buttons">
-            <Link to="/collection" className="hero-btn primary-btn">
+            <Link to="/collections" className="hero-btn primary-btn">
               Explore Collection
               <ArrowRight size={19} />
             </Link>

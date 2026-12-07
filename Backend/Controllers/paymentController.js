@@ -144,10 +144,6 @@ const createRazorpayOrder = async (req, res) => {
 // VERIFY RAZORPAY PAYMENT
 // ======================================
 
-// ======================================
-// VERIFY RAZORPAY PAYMENT
-// ======================================
-
 const verifyRazorpayPayment = async (req, res) => {
     let session;
 
